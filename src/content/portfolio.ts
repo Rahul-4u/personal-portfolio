@@ -39,6 +39,9 @@ import {
   Brain,
   Award,
   Zap,
+  TrendingUp,
+  Search,
+  BarChart2,
 } from "lucide-react";
 
 import heroPortrait from "@/assets/hero-portrait-cutout.webp";
@@ -100,7 +103,7 @@ export const navItems: NavItem[] = [
 
 export const hero = {
   greeting: "Hello,",
-  rotatingTitles: ["Full-Stack Developer", "WordPress Engineer", "React & Next.js Dev", "PHP Developer"],
+  rotatingTitles: ["Full-Stack Developer", "WordPress Engineer", "React & Next.js Dev", "PHP Developer", "SEO Specialist"],
   paragraphs: [
     "I build modern websites, powerful web applications, and custom digital solutions using React, Next.js, PHP, WordPress, Squarespace, and Wix.",
     "I turn complex ideas into scalable, responsive, and high-performing digital experiences.",
@@ -134,6 +137,7 @@ export const services: Service[] = [
   { title: "Wix Development", icon: Sparkles, description: "Wix websites with Velo-powered custom functionality, third-party integrations and fully responsive designs." },
   { title: "Custom PHP Development", icon: FileCode2, description: "Custom PHP functionality, forms, dashboards and integrations written to be secure, efficient and easy to maintain." },
   { title: "Website Bug Fixing & Optimization", icon: Bug, description: "Fast diagnosis of broken layouts, errors and conflicts, plus speed and performance optimization for a smoother site." },
+  { title: "SEO & Website Ranking", icon: TrendingUp, description: "On-page SEO setup, Google Search Console verification, structured data, sitemap, robots.txt and keyword optimization to help your site rank higher on Google." },
 ];
 
 export type SkillGroup = { title: string; icon: LucideIcon; skills: string[] };
@@ -145,6 +149,7 @@ export const skillGroups: SkillGroup[] = [
   { title: "Squarespace Development", icon: Square, skills: ["Advanced Squarespace Customization", "Custom JavaScript Development", "Custom CSS", "Advanced Website Functionality", "Responsive Design Customization"] },
   { title: "Wix Development", icon: Sparkles, skills: ["Wix Website Development", "Wix Velo", "Custom Functionality", "Third-Party Integrations", "Responsive Website Development"] },
   { title: "Professional Strengths", icon: Brain, skills: ["Advanced Problem Solving", "Complex Bug Fixing", "Technical Troubleshooting", "Website Optimization", "Performance Optimization", "Custom Development Solutions", "Client Communication", "Project Management"] },
+  { title: "SEO & Digital Marketing", icon: TrendingUp, skills: ["On-Page SEO", "Google Search Console", "Keyword Research & Optimization", "Structured Data / Schema Markup", "Sitemap & Robots.txt", "Core Web Vitals Optimization", "Meta Tags & Open Graph", "Local SEO", "Google Analytics Setup", "Website Speed Optimization"] },
 ];
 
 export const techBadges: { name: string; icon: LucideIcon }[] = [
@@ -160,6 +165,7 @@ export const techBadges: { name: string; icon: LucideIcon }[] = [
   { name: "Wix", icon: Sparkles },
   { name: "HTML5", icon: LayoutTemplate },
   { name: "CSS3", icon: Puzzle },
+  { name: "SEO", icon: Search },
 ];
 
 export const projectCategories = [
@@ -227,7 +233,7 @@ export const whyMe: { title: string; text: string; icon: LucideIcon }[] = [
   { title: "Full-Stack Development Skills", text: "Comfortable across the frontend, backend and everything in between.", icon: Layers },
   { title: "Advanced WordPress Expertise", text: "Custom plugins, themes, Gutenberg blocks and page-builder development.", icon: Globe },
   { title: "Strong Problem-Solving Ability", text: "Complex bugs and tricky requirements are where I do my best work.", icon: Brain },
-  { title: "Custom Development Solutions", text: "Functionality built around your needs, not limited by templates.", icon: Wrench },
+  { title: "SEO & Google Ranking", text: "On-page SEO, Search Console setup, schema markup and keyword optimization to rank your site higher on Google.", icon: TrendingUp },
   { title: "Responsive & Performance-Focused", text: "Fast-loading sites that look and work great on every device.", icon: Gauge },
 ];
 
