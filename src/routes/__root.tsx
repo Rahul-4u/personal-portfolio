@@ -98,7 +98,16 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         content: "Portfolio of Rahul Baishnab, Senior-Level Full-Stack Web Developer.",
       },
       { property: "og:type", content: "website" },
+      { property: "og:url", content: "https://rahulweb24.vercel.app/" },
+      { property: "og:image", content: "https://rahulweb24.vercel.app/og-image.jpg" },
+      { property: "og:image:width", content: "1200" },
+      { property: "og:image:height", content: "630" },
+      { property: "og:image:alt", content: "Rahul Baishnab — Full-Stack Web Developer" },
+      { property: "og:site_name", content: "Rahul Baishnab Portfolio" },
+      { property: "og:locale", content: "en_US" },
+      { property: "fb:profile_id", content: "61560847376586" },
       { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:image", content: "https://rahulweb24.vercel.app/og-image.jpg" },
     ],
     links: [
       {
@@ -137,7 +146,8 @@ function RootShell({ children }: { children: ReactNode }) {
               url: "https://rahulweb24.vercel.app",
               sameAs: [
                 "https://github.com/Rahul-4u",
-                "https://www.linkedin.com/in/rahulbaishnab"
+                "https://www.linkedin.com/in/rahulbaishnab",
+                "https://www.facebook.com/profile.php?id=61560847376586"
               ],
               knowsAbout: [
                 "Full Stack Web Development",
@@ -145,7 +155,10 @@ function RootShell({ children }: { children: ReactNode }) {
                 "Next.js",
                 "PHP",
                 "WordPress Development",
-                "Tailwind CSS"
+                "Tailwind CSS",
+                "SEO",
+                "Google Search Console",
+                "Schema Markup"
               ],
               address: {
                 "@type": "PostalAddress",

@@ -84,7 +84,7 @@ export type SocialLink = { label: string; href: string; icon: LucideIcon };
 export const socials: SocialLink[] = [
   { label: "GitHub", href: "https://github.com/Rahul-4u", icon: Github },
   { label: "LinkedIn", href: "https://www.linkedin.com/in/rahulbaishnab", icon: Linkedin },
-  { label: "Facebook", href: "https://web.facebook.com/rahul.baishnab.436978", icon: Facebook },
+  { label: "Facebook", href: "https://www.facebook.com/profile.php?id=61560847376586", icon: Facebook },
   { label: "Instagram", href: "https://www.instagram.com/", icon: Instagram },
 ];
 
