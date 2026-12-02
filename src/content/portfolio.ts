@@ -42,6 +42,8 @@ import {
   TrendingUp,
   Search,
   BarChart2,
+  Terminal,
+  Database,
 } from "lucide-react";
 
 import heroPortrait from "@/assets/hero-portrait-cutout.webp";
@@ -75,7 +77,7 @@ export const profile = {
   phoneHref: "tel:+8801314052672",
   availability: "Available for new projects",
   shortIntro:
-    "Full-Stack Web Developer building modern websites, custom WordPress solutions and web applications with React, Next.js, PHP, Squarespace and Wix.",
+    "Full-Stack Web Developer building modern websites, custom WordPress solutions and web applications with React, Next.js, Python, Django, PHP, Squarespace and Wix.",
 };
 
 export type SocialLink = { label: string; href: string; icon: LucideIcon };
@@ -103,9 +105,9 @@ export const navItems: NavItem[] = [
 
 export const hero = {
   greeting: "Hello,",
-  rotatingTitles: ["Full-Stack Developer", "WordPress Engineer", "React & Next.js Dev", "PHP Developer", "SEO Specialist"],
+  rotatingTitles: ["Full-Stack Developer", "Python & Django Dev", "WordPress Engineer", "React & Next.js Dev", "PHP Developer", "SEO Specialist"],
   paragraphs: [
-    "I build modern websites, powerful web applications, and custom digital solutions using React, Next.js, PHP, WordPress, Squarespace, and Wix.",
+    "I build modern websites, powerful web applications, and custom digital solutions using React, Next.js, Python, Django, PHP, WordPress, Squarespace, and Wix.",
     "I turn complex ideas into scalable, responsive, and high-performing digital experiences.",
   ],
   bigTextTop: "FULL STACK",
@@ -117,7 +119,7 @@ export const about = {
   heading: "Building Digital Experiences Through Code & Creativity",
   paragraphs: [
     "I am a Full-Stack Web Developer with 2+ years of professional experience in modern web technologies and CMS development.",
-    "My expertise includes React, Next.js, PHP, advanced WordPress development, custom plugin engineering, Elementor, Divi, Gutenberg, Squarespace, and Wix.",
+    "My expertise includes React, Next.js, Python, Django, PHP, advanced WordPress development, custom plugin engineering, Elementor, Divi, Gutenberg, Squarespace, and Wix.",
     "I enjoy solving challenging technical problems and building solutions that combine beautiful design with powerful functionality.",
     "My approach focuses on quality, performance, maintainability, and user experience.",
   ],
@@ -128,7 +130,8 @@ export type Service = { title: string; description: string; icon: LucideIcon };
 
 export const services: Service[] = [
   { title: "Frontend Development", icon: MonitorSmartphone, description: "Responsive, pixel-precise interfaces built with React, Next.js, JavaScript, HTML5 and CSS3 — fast, accessible and polished on every screen." },
-  { title: "Full-Stack Web Development", icon: Server, description: "End-to-end web applications with clean frontends, PHP backends, API integrations, custom business logic and database-driven features." },
+  { title: "Full-Stack Web Development", icon: Server, description: "End-to-end web applications with clean frontends, Python/Django & PHP backends, API integrations, custom business logic and database-driven features." },
+  { title: "Python & Django Development", icon: Terminal, description: "Robust, secure web applications, clinic & business management platforms, REST APIs and database-driven backends powered by Python and Django." },
   { title: "WordPress Development", icon: Globe, description: "Professional WordPress websites that are easy to manage, secure, scalable and tailored exactly to how your business works." },
   { title: "Custom WordPress Plugin Development", icon: Plug, description: "Purpose-built plugins that add the exact functionality you need — from admin tools and integrations to CRM-style features." },
   { title: "WordPress Theme Development", icon: LayoutTemplate, description: "Custom themes coded from scratch or extended from a solid base, with Gutenberg blocks and a clean editing experience." },
@@ -144,7 +147,8 @@ export type SkillGroup = { title: string; icon: LucideIcon; skills: string[] };
 
 export const skillGroups: SkillGroup[] = [
   { title: "Frontend Development", icon: Atom, skills: ["React.js", "Next.js", "JavaScript", "HTML5", "CSS3", "Responsive Web Design", "Modern UI/UX Implementation"] },
-  { title: "Backend Development", icon: Server, skills: ["PHP", "Backend Development", "API Integration", "Custom Business Logic", "Database-Driven Applications"] },
+  { title: "Python & Django Development", icon: Terminal, skills: ["Python", "Django Framework", "Django REST Framework", "Django ORM & Migrations", "PostgreSQL / SQLite", "Authentication & Role Portals", "Management Systems"] },
+  { title: "Backend Development", icon: Server, skills: ["Python", "Django", "PHP", "API Integration", "Custom Business Logic", "Database-Driven Applications"] },
   { title: "WordPress Development", icon: Globe, skills: ["Advanced Plugin Development", "Custom Theme Development", "Elementor Development", "Divi Builder", "Gutenberg Block Development", "Custom PHP Development", "WordPress CRM Development", "Custom WordPress Functionality"] },
   { title: "Squarespace Development", icon: Square, skills: ["Advanced Squarespace Customization", "Custom JavaScript Development", "Custom CSS", "Advanced Website Functionality", "Responsive Design Customization"] },
   { title: "Wix Development", icon: Sparkles, skills: ["Wix Website Development", "Wix Velo", "Custom Functionality", "Third-Party Integrations", "Responsive Website Development"] },
@@ -155,6 +159,8 @@ export const skillGroups: SkillGroup[] = [
 export const techBadges: { name: string; icon: LucideIcon }[] = [
   { name: "React", icon: Atom },
   { name: "Next.js", icon: Rocket },
+  { name: "Python", icon: Terminal },
+  { name: "Django", icon: Database },
   { name: "JavaScript", icon: Code2 },
   { name: "PHP", icon: FileCode2 },
   { name: "WordPress", icon: Globe },
@@ -172,6 +178,7 @@ export const projectCategories = [
   "WordPress Development",
   "Custom WordPress Plugins",
   "React & Next.js Applications",
+  "Python & Django",
   "PHP Development",
   "Squarespace Projects",
   "Wix Projects",
@@ -212,6 +219,7 @@ export const experience = {
   duration: "2+ Years of Professional Experience",
   responsibilities: [
     "Developing modern websites and web applications.",
+    "Building scalable backends and management platforms with Python & Django.",
     "Building custom WordPress plugins and themes.",
     "Developing custom PHP functionality.",
     "Working with React and Next.js.",
@@ -221,7 +229,7 @@ export const experience = {
     "Delivering client-focused digital solutions.",
   ],
   focusAreas: [
-    { title: "Websites & Web Applications", tag: "React · Next.js · PHP", text: "Developing modern websites and web applications, including React and Next.js builds with custom PHP functionality." },
+    { title: "Websites & Web Applications", tag: "React · Next.js · Python · Django · PHP", text: "Developing modern websites and full-stack web applications using React, Next.js, Python, Django and custom PHP functionality." },
     { title: "WordPress Engineering", tag: "Plugins · Themes", text: "Building custom WordPress plugins and themes, and extending Elementor, Divi and Gutenberg with custom features." },
     { title: "Squarespace & Wix", tag: "Custom Code", text: "Customizing Squarespace and Wix websites with custom JavaScript, CSS and Wix Velo functionality." },
     { title: "Quality & Performance", tag: "Debugging · Speed", text: "Solving complex development issues and improving website performance and responsiveness for client-focused results." },
@@ -268,6 +276,7 @@ export const footerServices = [
   "WordPress Development",
   "Custom Plugin Development",
   "React & Next.js",
+  "Python & Django",
   "Custom PHP Development",
   "Squarespace & Wix",
   "Bug Fixing & Optimization",

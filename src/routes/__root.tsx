@@ -151,6 +151,8 @@ function RootShell({ children }: { children: ReactNode }) {
               ],
               knowsAbout: [
                 "Full Stack Web Development",
+                "Python",
+                "Django",
                 "React",
                 "Next.js",
                 "PHP",

@@ -10,6 +10,7 @@ import { GsapMagnetic } from "./GsapMagnetic";
 import { GsapTilt } from "./GsapTilt";
 import deshlineImg from "../../assets/deshline-preview.jpg";
 import nexoraImg from "../../assets/nexora-preview.jpg";
+import doccureImg from "../../assets/doccure-preview.jpg";
 
 type ModalState = { project: Project; mode: "preview" | "details" } | null;
 
@@ -46,11 +47,27 @@ const nexoraProject = {
   ],
 } as unknown as Project;
 
+const doccureProject = {
+  title: "Doccure — Clinic Appointment & Live Queue Management",
+  category: "Python & Django",
+  description:
+    "Precision healthcare booking and live serial queue management platform built with Python & Django, featuring doctor search, instant slot booking, and dedicated doctor & patient dashboards.",
+  image: doccureImg,
+  liveUrl: "https://clinic-appointment-management-djang.vercel.app/",
+  isSample: false,
+  stack: ["Python", "Django", "PostgreSQL / SQLite", "Bootstrap", "HTML5/CSS3"],
+  details: [
+    "Doctor search by city, clinic, and medical specialty with instant in-clinic or HD video appointment booking.",
+    "Real-time live serial queue tracking with active serving status and zero wait guesswork.",
+    "Role-based doctor dashboard with appointment management, clinic availability settings, and prescription workflows.",
+  ],
+} as unknown as Project;
+
 export function Portfolio() {
   const [filter, setFilter] = useState<string>("All");
   const [modal, setModal] = useState<ModalState>(null);
   const filters = ["All", ...projectCategories];
-  const projects = useMemo(() => [deshlineProject, nexoraProject, ...baseProjects], []);
+  const projects = useMemo(() => [doccureProject, deshlineProject, nexoraProject, ...baseProjects], []);
   const visible = useMemo(
     () => (filter === "All" ? projects : projects.filter((p) => p.category === filter)),
     [filter, projects],
@@ -70,7 +87,7 @@ export function Portfolio() {
         <SectionHeading
           eyebrow="Latest Portfolio"
           title="Turning Ideas Into Powerful Digital Experiences"
-          description="A look at the kinds of websites and applications I build across WordPress, React, PHP, Squarespace and Wix."
+          description="A look at the kinds of websites and applications I build across WordPress, React, Python & Django, PHP, Squarespace and Wix."
         />
 
         <div

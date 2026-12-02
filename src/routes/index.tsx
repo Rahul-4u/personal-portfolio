@@ -26,7 +26,7 @@ if (typeof window !== "undefined") {
 
 const title = "Rahul Baishnab — Senior Full-Stack Web Developer";
 const description =
-  "Rahul Baishnab builds modern websites, custom WordPress plugins and themes, and web applications with React, Next.js, PHP, Squarespace and Wix.";
+  "Rahul Baishnab builds modern websites, custom WordPress plugins and themes, and web applications with React, Next.js, Python, Django, PHP, Squarespace and Wix.";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -34,7 +34,7 @@ export const Route = createFileRoute("/")({
       { title },
       { name: "description", content: description },
       { name: "google-site-verification", content: "PmnmM5rBOTHyTDKVhCdhPegl3ELSHriJ6kx6eV6t9AQ" },
-      { name: "keywords", content: "Rahul Baishnab, Full Stack Web Developer Bangladesh, WordPress Developer Bangladesh, WordPress Plugin Developer, Next.js React Developer, Freelance Web Developer, SEO Expert Bangladesh, SEO Specialist Sylhet, Website SEO Optimization" },
+      { name: "keywords", content: "Rahul Baishnab, Full Stack Web Developer Bangladesh, Python Django Developer, WordPress Developer Bangladesh, WordPress Plugin Developer, Next.js React Developer, Freelance Web Developer, SEO Expert Bangladesh, SEO Specialist Sylhet, Website SEO Optimization" },
       { property: "og:title", content: title },
       { property: "og:description", content: description },
       { property: "og:type", content: "website" },
